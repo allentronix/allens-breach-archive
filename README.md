@@ -42,7 +42,7 @@ As I work through each investigation, I hope to improve my ability to research, 
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This repository is intended for educational and defensive cybersecurity research.
 
