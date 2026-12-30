@@ -29,7 +29,7 @@ A collection of real-world cybersecurity incidents that I research and document.
 | # | Investigation | Category |
 |---|---|---|
 | 01 | [WannaCry Ransomware Attack (2017)](investigations/001-wannacry-ransomware/README.md) | Ransomware |
-| 02 | [Moniker Link – CVE-2024-21413](investigations/002- Moniker Link -CVE-2024-21413 (THM)/README.md) | Vulnerability Analysis |
+| 02 | [Moniker Link – CVE-2024-21413](investigations/002-moniker-link-cve-2024-21413/README.md) | Vulnerability Analysis |
 
 ---
 
