@@ -26,10 +26,11 @@ Each investigation includes research, an explanation of the attack, security les
 
 A collection of real-world cybersecurity incidents that I research and document. New investigations will be added as I complete them.
 
-| # | Investigation | Category |
-|---|---|---|
-| 01 | [WannaCry Ransomware Attack (2017)](investigations/001-wannacry-ransomware/README.md) | Ransomware |
-| 02 | [Moniker Link – CVE-2024-21413](investigations/002-moniker-link-cve-2024-21413/README.md) | Vulnerability Analysis |
+| #   | Investigation                                                                             | Category                   |
+| --- | ----------------------------------------------------------------------------------------- | -------------------------- |
+| 01  | [WannaCry Ransomware Attack (2017)](investigations/001-wannacry-ransomware/README.md)     | Ransomware                 |
+| 02  | [Moniker Link – CVE-2024-21413](investigations/002-moniker-link-cve-2024-21413/README.md) | Vulnerability Analysis     |
+| 03  | [Blue – EternalBlue (MS17-010)](investigations/003-blue-eternalblue/README.md)            | Vulnerability Exploitation |
 
 ---
 
@@ -43,7 +44,7 @@ As I work through each investigation, I hope to improve my ability to research, 
 
 ---
 
-##  Disclaimer
+## Disclaimer
 
 This repository is intended for educational and defensive cybersecurity research.
 
