@@ -2,7 +2,13 @@
 
 ## Overview
 
-EternalBlue is a Windows vulnerability exploit that targets the Server Message Block version 1 (SMBv1) protocol. It takes advantage of weaknesses in Microsoft's SMB implementation to achieve remote code execution on vulnerable systems.
+EternalBlue is a Windows vulnerability exploit that targets the Server Message Block version 1 (SMBv1) protocol.
+
+**What is SMB?**
+
+SMB (Server Message Block) is a network protocol used by Windows computers to share files, folders and printers over a network. It allows computers to communicate and access shared resources.
+
+EternalBlue takes advantage of weaknesses in Microsoft's SMBv1 implementation to achieve remote code execution on vulnerable systems.
 
 Microsoft addressed the vulnerability through the MS17-010 security update released in March 2017.
 
